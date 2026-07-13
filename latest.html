@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuzzLocal | Latest News</title>
+
+    <meta name="description" content="Stay updated with the latest breaking news from BuzzLocal.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="top-header">
+
+<div class="logo">
+<a href="index.html">
+<img src="images/logo.png" alt="BuzzLocal Logo">
+</a>
+</div>
+
+<div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search BuzzLocal...">
+
+    <button id="searchBtn">
+        <i class="fas fa-search"></i>
+    </button>
+
+    <div id="suggestions" class="suggestions"></div>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+ <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul id="nav-menu">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="region.html">Region</a></li>
+<li><a class="active" href="latest.html">Latest</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="sports.html">Sports</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="bootstrap.html">Bootstrap</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Breaking News -->
+
+<section class="page-banner">
+
+<h1>Latest News</h1>
+
+<p>
+
+Stay informed with breaking news,
+important announcements and trending stories.
+
+</p>
+
+</section>
+
+<!-- News Ticker -->
+
+<section class="ticker">
+
+<marquee behavior="scroll" direction="left">
+
+🚨 Breaking: Heavy rainfall warning issued • New Smart City Project Announced • National Football Finals this Weekend • Free Health Camp in Port Louis • Technology Expo opens next Friday
+
+</marquee>
+
+</section>
+
+<!-- Main Articles -->
+
+<section class="cards">
+
+<div class="card">
+
+<img src="images/latest1.jpg" alt="Road Construction">
+
+<h2>Road Expansion Project Begins</h2>
+
+<p>
+
+Construction has officially started on the new highway expansion aimed at reducing traffic congestion.
+
+</p>
+
+<a href="https://rda.govmu.org/rda/?cat=11" class="btn-small" target="_blank">Read More</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/latest2.jpg" alt="Education">
+
+<h2>University Launches New Program</h2>
+
+<p>
+
+A new Artificial Intelligence degree programme has been introduced for the upcoming academic year.
+
+</p>
+
+<a href="https://www.utm.ac.mu/" class="btn-small" target="_blank">Read More</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/latest3.jpg" alt="Healthcare">
+
+<h2>Hospital Opens Emergency Wing</h2>
+
+<p>
+
+The new emergency department is expected to improve healthcare services for thousands of residents.
+
+</p>
+
+<a href="https://artemismauritius.mu/" class="btn-small" target="_blank">Read More</a>
+
+</div>
+
+</section>
+
+<!-- Trending -->
+
+<section class="news-section">
+
+<h2>Trending Stories</h2>
+
+<article>
+
+<h3>🌴 Tourism Numbers Increase</h3>
+
+<p>
+
+Mauritius welcomes a record number of international visitors during the holiday season.
+
+</p>
+
+</article>
+
+<article>
+
+<h3>⚽ Local Team Qualifies for Finals</h3>
+
+<p>
+
+City FC advances after an exciting semi-final victory.
+
+</p>
+
+</article>
+
+<article>
+
+<h3>🎵 Summer Music Festival Announced</h3>
+
+<p>
+
+International and local artists will perform during the annual festival.
+
+</p>
+
+</article>
+
+</section>
+
+<!-- Popular Topics -->
+
+<section class="table-section">
+
+<h2>Popular Topics</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Topic</th>
+
+<th>Articles</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>Politics</td>
+
+<td>34</td>
+
+<td>Trending</td>
+
+</tr>
+
+<tr>
+
+<td>Sports</td>
+
+<td>28</td>
+
+<td>Popular</td>
+
+</tr>
+
+<tr>
+
+<td>Technology</td>
+
+<td>22</td>
+
+<td>Trending</td>
+
+</tr>
+
+<tr>
+
+<td>Education</td>
+
+<td>18</td>
+
+<td>Active</td>
+
+</tr>
+
+<tr>
+
+<td>Entertainment</td>
+
+<td>16</td>
+
+<td>Popular</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- Archive -->
+
+<section class="news-section">
+
+<h2>News Archive</h2>
+
+<ul>
+
+<li>June 2026 News</li>
+
+<li>May 2026 News</li>
+
+<li>April 2026 News</li>
+
+<li>March 2026 News</li>
+
+<li>February 2026 News</li>
+
+</ul>
+
+</section>
+
+<!-- Audio News -->
+
+<section class="news-section">
+
+<h2>BuzzLocal Audio Update</h2>
+
+<p>
+Listen to our latest news audio briefing.
+</p>
+
+<audio controls>
+
+<source src="audio/buzzlocal-news.mp3" type="audio/mpeg">
+
+Your browser does not support the audio element.
+
+</audio>
+
+</section>
+
+<!-- Video News -->
+
+<section class="news-section">
+
+    <h2>Latest Weather Update</h2>
+
+    <p>
+        Watch the latest weather update regarding the cyclone situation in Mauritius.
+    </p>
+
+    <iframe
+        width="800"
+        height="450"
+        src="https://www.youtube.com/embed/Bsbie2GhEts"
+        title="Weather Update"
+        allowfullscreen>
+    </iframe>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>About BuzzLocal</h3>
+
+<p>
+
+Providing reliable news and information to communities across Mauritius.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="sports.html">Sports</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+<a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+<a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p><i class="fas fa-envelope"></i> info@buzzlocal.com</p>
+
+<p><i class="fas fa-phone"></i> +230 5555 5555</p>
+
+<p><i class="fas fa-map-marker-alt"></i> Port Louis, Mauritius</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>
+
+© 2026 BuzzLocal. All Rights Reserved.
+
+</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:50px;height:20px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+            </p>
+
+</div>
+
+</footer>
+
+<button id="topBtn" onclick="topFunction()">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+</body>
+
+</html>

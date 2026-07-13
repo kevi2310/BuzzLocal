@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuzzLocal | Community Events</title>
+
+    <meta name="description" content="Discover upcoming community events across Mauritius.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="top-header">
+
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="BuzzLocal Logo">
+            </a>
+        </div>
+
+       <div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search BuzzLocal...">
+
+    <button id="searchBtn">
+        <i class="fas fa-search"></i>
+    </button>
+
+    <div id="suggestions" class="suggestions"></div>
+
+</div>
+
+    </div>
+
+</header>
+
+<nav>
+
+ <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul id="nav-menu">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="region.html">Region</a></li>
+<li><a href="latest.html">Latest</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="sports.html">Sports</a></li>
+<li><a class="active" href="events.html">Events</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="bootstrap.html">Bootstrap</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>Community Events</h1>
+
+<p>
+
+Stay informed about festivals,
+charity activities,
+concerts,
+sports events and workshops happening around Mauritius.
+
+</p>
+
+</section>
+
+<!-- Featured Event -->
+
+<section class="featured-news">
+
+<img src="images/event-banner.jpg" alt="Festival">
+
+<div class="featured-content">
+
+<span class="breaking">UPCOMING EVENT</span>
+
+<h2>Mauritius Cultural Festival 2026</h2>
+
+<p>
+
+Experience live performances,
+traditional dances,
+local food stalls,
+craft exhibitions and family entertainment.
+
+</p>
+
+<a href="https://mauritiusfestival.com/" class="btn-small" target="_blank">
+
+Register Now
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Event Cards -->
+
+<section class="cards">
+
+<div class="card">
+
+<img src="images/music.jpg" alt="Music Festival">
+
+<h3>Music Festival</h3>
+
+<p>
+
+Enjoy live bands,
+DJ performances,
+food trucks and entertainment.
+
+</p>
+
+<a href="https://mauritiusfestival.com/" class="btn-small" target="_blank">
+
+View Details
+
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/charity.jpg" alt="Charity Walk">
+
+<h3>Charity Walk</h3>
+
+<p>
+
+Join hundreds of volunteers
+raising funds for local charities.
+
+</p>
+
+<a href="https://roag.org/events/event-info/4273/hilton-charity-trail-2026" class="btn-small" target="_blank">
+
+Register
+
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="images/workshop.jpg" alt="Workshop">
+
+<h3>Technology Workshop</h3>
+
+<p>
+
+Learn web development,
+AI,
+cybersecurity
+and digital skills.
+
+</p>
+
+<a href="https://www.utm.ac.mu/" class="btn-small" target="_blank">
+
+Join Workshop
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Event Schedule -->
+
+<section class="table-section">
+
+<h2>Upcoming Event Schedule</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Date</th>
+
+<th>Event</th>
+
+<th>Location</th>
+
+<th>Time</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>10 July</td>
+
+<td>Food Festival</td>
+
+<td>Port Louis</td>
+
+<td>10:00 AM</td>
+
+</tr>
+
+<tr>
+
+<td>14 July</td>
+
+<td>Beach Cleanup</td>
+
+<td>Flic en Flac</td>
+
+<td>8:00 AM</td>
+
+</tr>
+
+<tr>
+
+<td>18 July</td>
+
+<td>Technology Workshop</td>
+
+<td>Ebène</td>
+
+<td>9:30 AM</td>
+
+</tr>
+
+<tr>
+
+<td>23 July</td>
+
+<td>Music Concert</td>
+
+<td>Curepipe</td>
+
+<td>7:00 PM</td>
+
+</tr>
+
+<tr>
+
+<td>30 July</td>
+
+<td>Sports Carnival</td>
+
+<td>Rose Hill</td>
+
+<td>11:00 AM</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<!-- Upcoming Activities -->
+
+<section class="news-section">
+
+<h2>Why Attend?</h2>
+
+<ul>
+
+<li>✔ Meet local communities</li>
+
+<li>✔ Discover new businesses</li>
+
+<li>✔ Support charities</li>
+
+<li>✔ Enjoy cultural performances</li>
+
+<li>✔ Family-friendly entertainment</li>
+
+<li>✔ Free workshops and seminars</li>
+
+</ul>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="cards">
+
+<div class="card">
+
+<img src="images/event1.jpg" alt="Festival">
+
+<h3>Cultural Festival</h3>
+
+</div>
+
+<div class="card">
+
+<img src="images/event2.jpg" alt="Concert">
+
+<h3>Live Concert</h3>
+
+</div>
+
+<div class="card">
+
+<img src="images/event3.jpg" alt="Community Event">
+
+<h3>Community Fair</h3>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>About BuzzLocal</h3>
+
+<p>
+
+Keeping communities connected through
+events,
+news and local stories.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="sports.html">Sports</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+<a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+<a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p><i class="fas fa-envelope"></i> info@buzzlocal.com</p>
+<p><i class="fas fa-phone"></i> +230 5555 5555</p>
+<p><i class="fas fa-map-marker-alt"></i> Port Louis, Mauritius</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>
+
+© 2026 BuzzLocal. All Rights Reserved.
+
+</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:50px;height:20px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+            </p>
+
+</div>
+
+</footer>
+
+<button id="topBtn" onclick="topFunction()">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+</body>
+
+</html>

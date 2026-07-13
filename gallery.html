@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BuzzLocal | Photo Gallery</title>
+
+    <meta name="description" content="Browse BuzzLocal's gallery of local news, sports and community events.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="top-header">
+
+<div class="logo">
+
+<a href="index.html">
+
+<img src="images/logo.png" alt="BuzzLocal Logo">
+
+</a>
+
+</div>
+
+<div class="search-container">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search BuzzLocal...">
+
+    <button id="searchBtn">
+        <i class="fas fa-search"></i>
+    </button>
+
+    <div id="suggestions" class="suggestions"></div>
+
+</div>
+
+</div>
+
+</header>
+
+<nav>
+
+ <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul id="nav-menu">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="region.html">Region</a></li>
+<li><a href="latest.html">Latest</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="sports.html">Sports</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a class="active" href="gallery.html">Gallery</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="bootstrap.html">Bootstrap</a></li>
+
+</ul>
+
+</nav>
+
+<!-- Banner -->
+
+<section class="page-banner">
+
+<h1>BuzzLocal Photo Gallery</h1>
+
+<p>
+
+Browse memorable moments from local news,
+community events,
+sports competitions
+and cultural celebrations.
+
+</p>
+
+</section>
+
+<!-- Gallery -->
+
+<section class="gallery">
+
+<figure class="gallery-item">
+
+<img src="images/gallery1.jpg" alt="City Festival" onclick="openImage(this.src)">
+
+<figcaption>City Festival</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery2.jpg" alt="Football Match" onclick="openImage(this.src)">
+
+<figcaption>Football Championship</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery3.jpg" alt="Community Event" onclick="openImage(this.src)">
+
+<figcaption>Community Fair</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery4.jpg" alt="Beach Cleanup" onclick="openImage(this.src)">
+
+<figcaption>Beach Cleanup</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery5.jpg" alt="Music Festival" onclick="openImage(this.src)">
+
+<figcaption>Music Festival</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery6.jpg" alt="Technology Expo" onclick="openImage(this.src)">
+
+<figcaption>Technology Expo</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery7.jpg" alt="School Event" onclick="openImage(this.src)">
+
+<figcaption>School Celebration</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery8.jpg" alt="Sports Day" onclick="openImage(this.src)">
+
+<figcaption>Sports Day</figcaption>
+
+</figure>
+
+<figure class="gallery-item">
+
+<img src="images/gallery9.jpg" alt="Food Festival" onclick="openImage(this.src)">
+
+<figcaption>Food Festival</figcaption>
+
+</figure>
+
+</section>
+
+<!-- Lightbox -->
+
+<div id="lightbox" class="lightbox">
+
+<span class="close" onclick="closeImage()">&times;</span>
+
+<img id="lightbox-img" src="" alt="Expanded Image">
+
+</div>
+
+<!-- Gallery Information -->
+
+<section class="news-section">
+
+<h2>About Our Gallery</h2>
+
+<p>
+
+BuzzLocal captures the best moments from around Mauritius,
+including breaking news,
+community activities,
+charity events,
+sports competitions,
+education,
+tourism
+and cultural celebrations.
+
+</p>
+
+<p>
+
+Our photo gallery is updated regularly to keep visitors informed
+about what's happening across the island.
+
+</p>
+
+</section>
+
+<!-- Categories -->
+
+<section class="cards">
+
+<div class="card">
+
+<i class="fas fa-newspaper fa-3x"></i>
+
+<h3>News</h3>
+
+<p>
+
+Photos from breaking news stories and important announcements.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-futbol fa-3x"></i>
+
+<h3>Sports</h3>
+
+<p>
+
+Local tournaments,
+school competitions
+and championships.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-calendar-check fa-3x"></i>
+
+<h3>Events</h3>
+
+<p>
+
+Community gatherings,
+concerts,
+charity activities
+and exhibitions.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<h3>About BuzzLocal</h3>
+
+<p>
+
+Connecting communities through trusted local news and media.
+
+</p>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="news.html">News</a></li>
+<li><a href="events.html">Events</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Follow Us</h3>
+
+<div class="social-icons">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+<div class="footer-box">
+
+<h3>Contact</h3>
+
+<p><i class="fas fa-envelope"></i> info@buzzlocal.com</p>
+
+<p><i class="fas fa-phone"></i> +230 5555 5555</p>
+
+<p><i class="fas fa-location-dot"></i> Port Louis, Mauritius</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+<p>
+
+© 2026 BuzzLocal. All Rights Reserved.
+
+</p>
+
+            <p>
+                <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:50px;height:20px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!" />
+    </a>
+            </p>
+
+</div>
+
+</footer>
+
+<button id="topBtn" onclick="topFunction()">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+</body>
+
+</html>
